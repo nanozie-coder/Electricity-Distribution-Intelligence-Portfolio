@@ -36,7 +36,25 @@ Commercial performance: **January 2024–March 2026 (27 months)**. Band A servic
 | Band A Service Intelligence | Sampled service events and recurrence |
 | Executive Exception Centre | Commercial gaps and service investigation priorities |
 
-Reviewed visual previews will be added to [screenshots](screenshots/README.md). See [demonstration notes](demo/README.md).
+### Executive Commercial Performance
+
+Historical energy-to-cash conversion, collection efficiency and indicative ATC&C performance.
+
+![Executive Commercial Performance](screenshots/01-Executive-Commercial-Performance.PNG)
+
+### Band A Service Intelligence
+
+Sampled feeder-service events, recurrence and concentration; not a network-wide census.
+
+![Band A Service Intelligence](screenshots/02-Band-A-Service-Intelligence.PNG)
+
+### Executive Exception Centre
+
+Commercial gaps and service exceptions for further management investigation, not an official compliance determination.
+
+![Executive Exception Centre](screenshots/03-Executive-Exception-Centre.PNG)
+
+See [demonstration notes](demo/README.md).
 
 ## Project documentation
 
